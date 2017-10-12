@@ -1,5 +1,6 @@
 tRophicPosition TO DO
 
+- [x] Set up a class IsoData for the isotope data
 - [ ] Add TDF and Isotope Data to the output of a model run
 - [ ] Implement a class for posterior distributions of TP and alpha
 - [ ] summary (with mode) for a class posteriorTP/posteriorAlpha
@@ -8,7 +9,6 @@ tRophicPosition TO DO
 
 ## minor details
 
-- [x] Set up a class IsoData for the isotope data
 - [ ] Send a data frame to screenIsotopeData()
 - [ ] Change deltaC to DELTAC (same to deltaN)
 - [x] Check the decimal points in the vignette
