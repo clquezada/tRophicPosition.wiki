@@ -3,3 +3,5 @@ tRophicPosition TO DO
 - [ ] Add TDF and Isotope Data to the output of a model run
 - [ ] Implement a class for posterior distributions of TP and alpha
 - [ ] summary (with mode) for a class posteriorTP/posteriorAlpha
+- [ ] Implement Hussey et al. (2014) method: Rescaling the trophic structure of marine food webs. Ecology Letters, 17, 239–250.
+- [ ] Implement Bradley et al. (2015) method: Trophic position estimates of marine teleosts using amino acid compound specific isotopic analysis. Limnology and Oceanography: Methods, 13, 476–493.
