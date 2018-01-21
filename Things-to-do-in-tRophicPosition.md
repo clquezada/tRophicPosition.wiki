@@ -11,6 +11,7 @@
 
 ## Minor improvement
 
+- [ ] Add testing for numerical/string values in arguments of jagsBayesianModel() and related functions
 - [ ] Send a data frame to screenIsotopeData()
 - [ ] Change deltaC to DELTAC (same to deltaN)
 - [x] Check the decimal points in the vignette
