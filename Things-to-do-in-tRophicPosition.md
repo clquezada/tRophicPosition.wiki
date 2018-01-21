@@ -3,6 +3,7 @@
 ## Major improvement
 
 - [x] Set up a class IsoData for the isotope data
+- [ ] Add testing for numerical/string values in arguments of jagsBayesianModel() and related functions
 - [ ] Add TDF and Isotope Data to the output of a model run
 - [ ] Implement a class for posterior distributions of TP and alpha
 - [ ] summary (with mode) for a class posteriorTP/posteriorAlpha
@@ -11,7 +12,6 @@
 
 ## Minor improvement
 
-- [ ] Add testing for numerical/string values in arguments of jagsBayesianModel() and related functions
 - [ ] Send a data frame to screenIsotopeData()
 - [ ] Change deltaC to DELTAC (same to deltaN)
 - [x] Check the decimal points in the vignette
